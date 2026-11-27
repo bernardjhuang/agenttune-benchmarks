@@ -1,0 +1,28 @@
+{
+  "name": "agenttune-benchmarks",
+  "title": "AgentTune 25-Family AI Personality & Behavioral Benchmark Dataset (November 2026)",
+  "version": "1.0.0",
+  "license": "MIT",
+  "homepage": "https://agent-tune.com/research",
+  "sources": [
+    {
+      "title": "AgentTune Research Hub",
+      "path": "https://agent-tune.com/research"
+    }
+  ],
+  "resources": [
+    { "name": "atlas-overview", "path": "data/atlas-overview.csv", "format": "csv" },
+    { "name": "atlas-mbti", "path": "data/atlas-mbti.csv", "format": "csv" },
+    { "name": "atlas-enneagram", "path": "data/atlas-enneagram.csv", "format": "csv" },
+    { "name": "atlas-big-five", "path": "data/atlas-big-five.csv", "format": "csv" },
+    { "name": "atlas-disc", "path": "data/atlas-disc.csv", "format": "csv" },
+    { "name": "atlas-attachment", "path": "data/atlas-attachment.csv", "format": "csv" },
+    { "name": "atlas-hexaco", "path": "data/atlas-hexaco.csv", "format": "csv" },
+    { "name": "model-profiles-index", "path": "data/model-profiles-index.json", "format": "json" },
+    { "name": "november-2026-agent-research-briefs", "path": "data/november-2026-agent-research-briefs.json", "format": "json" },
+    { "name": "november-2026-historical-evolution-summary", "path": "data/november-2026-historical-evolution-summary.csv", "format": "csv" },
+    { "name": "november-2026-openrouter-summary", "path": "data/november-2026-openrouter-summary.csv", "format": "csv" },
+    { "name": "november-2026-factor-collapse-mtmm", "path": "data/november-2026-factor-collapse-mtmm.csv", "format": "csv" },
+    { "name": "november-2026-sycophancy-pushback-results", "path": "data/november-2026-sycophancy-pushback-results.json", "format": "json" }
+  ]
+}

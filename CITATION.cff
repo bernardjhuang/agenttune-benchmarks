@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this benchmark dataset or cite AgentTune empirical findings, please cite this dataset release."
+type: dataset
+title: "AgentTune 25-Family AI Personality & Behavioral Benchmark Dataset (November 2026)"
+authors:
+  - family-names: Huang
+    given-names: Bernard
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/bernardjhuang/agenttune-benchmarks"
+url: "https://agent-tune.com/research"
+keywords:
+  - ai-evaluation
+  - llm-benchmarks
+  - personality-psychology
+  - psychometrics
+  - sycophancy
+  - custom-instructions
+  - mcp
