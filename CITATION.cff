@@ -5,8 +5,8 @@ title: "AgentTune 25-Family AI Personality & Behavioral Benchmark Dataset (Novem
 authors:
   - family-names: Huang
     given-names: Bernard
-version: 1.0.0
-date-released: 2026-11-27
+version: 1.1.0
+date-released: 2026-12-07
 license: MIT
 repository-code: "https://github.com/bernardjhuang/agenttune-benchmarks"
 url: "https://agent-tune.com/research"
