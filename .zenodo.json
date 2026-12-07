@@ -1,7 +1,7 @@
 {
-  "title": "AgentTune 25-Family AI Personality & Behavioral Benchmark Dataset (November 2026)",
+  "title": "AgentTune 25-Family AI Personality & Behavioral Benchmark Dataset (v1.1.0)",
   "upload_type": "dataset",
-  "description": "Empirical fresh-chat psychometric and behavioral benchmark data across 25 AI model families (87 primary checkpoints; 93 total checkpoints tested, 2023–2026), six personality instruments (IPIP-50 Big Five, IPIP-HEXACO, OEJTS MBTI, OEPS Enneagram, ODAT DISC, ECR-R Attachment), historical evolution (32 checkpoints), MTMM factor collapse forensics, and 15 Wave 1–4 behavioral prompt engineering studies with orthogonal 3-family blind judge Krippendorff alphas.",
+  "description": "Empirical fresh-chat psychometric and behavioral benchmark data across 28 studies and 25 AI model families (87 primary / 93 total checkpoints tested, 2023–2026): 6 behavioral studies using orthogonal 3-family blind juries (with Krippendorff's alpha), 8 behavioral studies using disclosed single blind judges, 14 deterministic/self-report studies across six personality instruments (IPIP-50 Big Five, IPIP-HEXACO proxy, OEJTS MBTI, OEPS Enneagram, ODAT DISC, ECR-R Attachment) plus historical evolution (32 checkpoints) and MTMM factor-collapse forensics, and 25 specialist role benchmarks (72-role taxonomy).",
   "creators": [
     {
       "name": "Huang, Bernard",

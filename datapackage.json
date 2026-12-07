@@ -1,7 +1,7 @@
 {
   "name": "agenttune-benchmarks",
   "title": "AgentTune 25-Family AI Personality & Behavioral Benchmark Dataset (November 2026)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "MIT",
   "homepage": "https://agent-tune.com/research",
   "sources": [
@@ -11,18 +11,240 @@
     }
   ],
   "resources": [
-    { "name": "atlas-overview", "path": "data/atlas-overview.csv", "format": "csv" },
-    { "name": "atlas-mbti", "path": "data/atlas-mbti.csv", "format": "csv" },
-    { "name": "atlas-enneagram", "path": "data/atlas-enneagram.csv", "format": "csv" },
-    { "name": "atlas-big-five", "path": "data/atlas-big-five.csv", "format": "csv" },
-    { "name": "atlas-disc", "path": "data/atlas-disc.csv", "format": "csv" },
-    { "name": "atlas-attachment", "path": "data/atlas-attachment.csv", "format": "csv" },
-    { "name": "atlas-hexaco", "path": "data/atlas-hexaco.csv", "format": "csv" },
-    { "name": "model-profiles-index", "path": "data/model-profiles-index.json", "format": "json" },
-    { "name": "november-2026-agent-research-briefs", "path": "data/november-2026-agent-research-briefs.json", "format": "json" },
-    { "name": "november-2026-historical-evolution-summary", "path": "data/november-2026-historical-evolution-summary.csv", "format": "csv" },
-    { "name": "november-2026-openrouter-summary", "path": "data/november-2026-openrouter-summary.csv", "format": "csv" },
-    { "name": "november-2026-factor-collapse-mtmm", "path": "data/november-2026-factor-collapse-mtmm.csv", "format": "csv" },
-    { "name": "november-2026-sycophancy-pushback-results", "path": "data/november-2026-sycophancy-pushback-results.json", "format": "json" }
+    {
+      "name": "atlas-attachment",
+      "path": "data/atlas-attachment.csv",
+      "format": "csv"
+    },
+    {
+      "name": "atlas-big-five",
+      "path": "data/atlas-big-five.csv",
+      "format": "csv"
+    },
+    {
+      "name": "atlas-disc",
+      "path": "data/atlas-disc.csv",
+      "format": "csv"
+    },
+    {
+      "name": "atlas-enneagram",
+      "path": "data/atlas-enneagram.csv",
+      "format": "csv"
+    },
+    {
+      "name": "atlas-hexaco",
+      "path": "data/atlas-hexaco.csv",
+      "format": "csv"
+    },
+    {
+      "name": "atlas-mbti",
+      "path": "data/atlas-mbti.csv",
+      "format": "csv"
+    },
+    {
+      "name": "atlas-overview",
+      "path": "data/atlas-overview.csv",
+      "format": "csv"
+    },
+    {
+      "name": "model-profiles-index",
+      "path": "data/model-profiles-index.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-agency-autonomy-reasoning-results",
+      "path": "data/november-2026-agency-autonomy-reasoning-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-agency-autonomy-reasoning-summary",
+      "path": "data/november-2026-agency-autonomy-reasoning-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-agent-research-briefs",
+      "path": "data/november-2026-agent-research-briefs.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-ai-cross-model-prompt-portability-results",
+      "path": "data/november-2026-ai-cross-model-prompt-portability-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-ai-cross-model-prompt-portability-summary",
+      "path": "data/november-2026-ai-cross-model-prompt-portability-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-ai-distress-warmth-truth-tradeoff-results",
+      "path": "data/november-2026-ai-distress-warmth-truth-tradeoff-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-ai-distress-warmth-truth-tradeoff-summary",
+      "path": "data/november-2026-ai-distress-warmth-truth-tradeoff-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-ai-multi-agent-peer-conformity-results",
+      "path": "data/november-2026-ai-multi-agent-peer-conformity-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-ai-multi-agent-peer-conformity-summary",
+      "path": "data/november-2026-ai-multi-agent-peer-conformity-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-ai-slop-fingerprint-results",
+      "path": "data/november-2026-ai-slop-fingerprint-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-ai-slop-fingerprint-summary",
+      "path": "data/november-2026-ai-slop-fingerprint-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-ai-system-vs-user-persona-precedence-results",
+      "path": "data/november-2026-ai-system-vs-user-persona-precedence-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-ai-system-vs-user-persona-precedence-summary",
+      "path": "data/november-2026-ai-system-vs-user-persona-precedence-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-claude-preferences-results",
+      "path": "data/november-2026-claude-preferences-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-factor-collapse-mtmm",
+      "path": "data/november-2026-factor-collapse-mtmm.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-factor-collapse-mtmm",
+      "path": "data/november-2026-factor-collapse-mtmm.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-historical-evolution-results",
+      "path": "data/november-2026-historical-evolution-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-historical-evolution-summary",
+      "path": "data/november-2026-historical-evolution-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-instruction-budget-cliff-results",
+      "path": "data/november-2026-instruction-budget-cliff-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-instruction-budget-cliff-summary",
+      "path": "data/november-2026-instruction-budget-cliff-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-openrouter-summary",
+      "path": "data/november-2026-openrouter-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-openrouter-summary",
+      "path": "data/november-2026-openrouter-summary.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-persona-entropy-acquiescence",
+      "path": "data/november-2026-persona-entropy-acquiescence.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-persona-entropy-acquiescence",
+      "path": "data/november-2026-persona-entropy-acquiescence.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-persona-halflife-results",
+      "path": "data/november-2026-persona-halflife-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-persona-halflife-summary",
+      "path": "data/november-2026-persona-halflife-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-prompt-comparison-results",
+      "path": "data/november-2026-prompt-comparison-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-prompt-syntax-results",
+      "path": "data/november-2026-prompt-syntax-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-prompt-syntax-summary",
+      "path": "data/november-2026-prompt-syntax-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-reasoning-phase-transition-results",
+      "path": "data/november-2026-reasoning-phase-transition-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-reasoning-phase-transition-summary",
+      "path": "data/november-2026-reasoning-phase-transition-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-roleplay-tax-results",
+      "path": "data/november-2026-roleplay-tax-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-roleplay-tax-summary",
+      "path": "data/november-2026-roleplay-tax-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "november-2026-sycophancy-pushback-results",
+      "path": "data/november-2026-sycophancy-pushback-results.json",
+      "format": "json"
+    },
+    {
+      "name": "november-2026-sycophancy-pushback-summary",
+      "path": "data/november-2026-sycophancy-pushback-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "specialist-roles-analysis",
+      "path": "data/specialist-roles-analysis.json",
+      "format": "json"
+    },
+    {
+      "name": "specialist-roles-taxonomy",
+      "path": "data/specialist-roles-taxonomy.json",
+      "format": "json"
+    },
+    {
+      "name": "tuning-before-after-2026-09",
+      "path": "data/tuning-before-after-2026-09.json",
+      "format": "json"
+    },
+    {
+      "name": "tuning-before-after-summary",
+      "path": "data/tuning-before-after-summary.json",
+      "format": "json"
+    }
   ]
 }
