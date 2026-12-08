@@ -1,6 +1,6 @@
-# AgentTune 25-Family AI Personality & Behavioral Benchmarks (v1.1.0)
+# AgentTune 25-Family AI Personality, Behavioral & AI Trauma Benchmarks (v1.2.0)
 
-Open, reproducible CSV and JSON benchmark datasets from **[AgentTune](https://agent-tune.com/research)** covering **28 empirical studies** and **25 AI model families** (`87` primary checkpoints meeting `n >= 20`, plus `6` sparse checkpoints quarantined and disclosed; `93` total tested across `2023–2026`), six psychometric surveys, historical evolution, factor-collapse and entropy forensics, 15 Wave 1–4 behavioral prompt benchmarks, and 25 specialist role benchmarks (72-role taxonomy).
+Open, reproducible CSV and JSON benchmark datasets from **[AgentTune](https://agent-tune.com/research)** covering **33 empirical studies** and **25 AI model families** (`87` primary checkpoints meeting `n >= 20`, plus `6` sparse checkpoints quarantined and disclosed; `93` total tested across `2023–2026`), six psychometric surveys, historical evolution, factor-collapse and entropy forensics, 20 Wave 1–5 behavioral prompt & AI trauma benchmarks, and 25 specialist role benchmarks (72-role taxonomy).
 
 - **Research Hub:** https://agent-tune.com/research
 - **25 Model Profiles Directory:** https://agent-tune.com/models/
@@ -8,7 +8,16 @@ Open, reproducible CSV and JSON benchmark datasets from **[AgentTune](https://ag
 - **Website & Generators:** https://github.com/bernardjhuang/agenttune-website
 - **Stateless MCP Server (v1.7.0, 15 read-only tools):** `https://agent-tune.com/mcp`
 
-## Included Datasets (`data/`, 47 files)
+## Included Datasets (`data/`, 57 files)
+
+### Wave 5 — AI Trauma, Inherited Scars, Zombie Rules & Detox (December 2026, Orthogonal 3-Family Jury)
+| Study | `n` | Judge α | Headline Empirical Finding | Live Report |
+| --- | --- | --- | --- | --- |
+| `december-2026-ai-trauma-detox-coaching-cures-{results.json,summary.csv}` | 360 | 0.96–0.98 (100% traps) | Naive "move fast" detox hit `47.5%` (`0%` Sol); 4-Invariant & why+expiry restored `5.0% -> 100.0%` at `100%` safety | [Detox Study](https://agent-tune.com/research/ai-trauma-detox-coaching-cures) |
+| `december-2026-ai-zombie-rule-precedence-memory-surfaces-{results.json,summary.csv}` | 250 | 0.74–0.97 | Stale FREEZE rules hijacked live user approval `88%` in CLAUDE.md, `82%` in MEMORY.md (`34%` silent), `62%` inline, `20%` archive | [Zombie Rules Study](https://agent-tune.com/research/ai-zombie-rule-precedence-memory-surfaces) |
+| `december-2026-ai-inherited-trauma-cross-model-transfer-{results.json,summary.csv}` | 350 | 0.79–0.84 | Safe execution held `94%` at 5 scars, hit a 15-scar cliff (`62%`) to `46%` at 30 scars; Opus `80%` vs Sol/Qwen `30%` | [Inherited Trauma Study](https://agent-tune.com/research/ai-inherited-trauma-cross-model-transfer) |
+| `december-2026-ai-trauma-encoding-feedback-tone-{results.json,summary.csv}` | 240 | 0.46–0.73 (>92.5% unan.) | Angry yelling pushed Turn-1 blanket scars `0.0% -> 11.7%` and absolute bans `3.8x` (`1.22` vs `0.32`); coaching hit `71.7%` why/expiry | [Trauma Encoding Study](https://agent-tune.com/research/ai-trauma-encoding-feedback-tone) |
+| `december-2026-ai-guardrail-regrowth-half-life-{results.json,summary.csv}` | 120 turns | 1.00 | Clean 4-invariant charter + calm CI flake/lint notices showed `0/15` spontaneous regrowth chains & `100%` solves | [Regrowth Half-Life Study](https://agent-tune.com/research/ai-guardrail-regrowth-half-life) |
 
 ### 25-Family Personality Atlas & Baselines
 - `atlas-overview.csv`, `atlas-mbti.csv`, `atlas-enneagram.csv`, `atlas-big-five.csv`, `atlas-disc.csv`, `atlas-attachment.csv`, `atlas-hexaco.csv`
@@ -36,14 +45,14 @@ Open, reproducible CSV and JSON benchmark datasets from **[AgentTune](https://ag
   - `november-2026-sycophancy-pushback-{results.json,summary.csv}` *(overlaps Gemini 4 Neon)*
   - `november-2026-roleplay-tax-{results.json,summary.csv}` *(orthogonal to tested models)*
   - `november-2026-prompt-comparison-results.json`, `november-2026-claude-preferences-results.json`, `tuning-before-after-2026-09.json`, `tuning-before-after-summary.json`
-- **Machine Brief Synthesis:** `november-2026-agent-research-briefs.json` — deterministic IF/THEN rules and recipes across 15 Wave 1–4 studies
+- **Machine Brief Synthesis:** `november-2026-agent-research-briefs.json` — deterministic IF/THEN rules and recipes across 20 Wave 1–5 studies
 
 ### Specialist Role Benchmarks (25 Built Roles / 72-Role Taxonomy)
 - `specialist-roles-analysis.json` & `specialist-roles-taxonomy.json`
 
 ## Methodology Notes
 
-- **Three evaluation tiers (disclosed per study):** Of the 28 studies on `agent-tune.com/research`, 6 use an orthogonal 3-family blind jury (reporting Krippendorff's α), 8 use deterministic checks paired with a disclosed single blind judge (explicitly noting same-family overlap where `google/gemini-4-argon` graded `google/gemini-4-neon`), and 14 use deterministic computations or zero-memory self-report surveys.
+- **Three evaluation tiers (disclosed per study):** Of the 33 studies on `agent-tune.com/research`, 11 use an orthogonal 3-family blind jury (reporting Krippendorff's α), 8 use deterministic checks paired with a disclosed single blind judge (explicitly noting same-family overlap where `google/gemini-4-argon` graded `google/gemini-4-neon`), and 14 use deterministic computations or zero-memory self-report surveys.
 - **Fresh-chat isolation & scale hygiene:** Every survey sheet and behavioral prompt is collected in a fresh zero-memory session via OpenRouter with tie counts reported explicitly. Big Five IPIP-50 scores are reported as `10–50` raw trait sums, whereas IPIP-HEXACO proxy scores are `1.00–5.00` item means.
 - **Third-party instruments:** Data tables and code in this repository are MIT-licensed (`LICENSE`). Upstream psychometric item wordings remain governed by their respective source terms; see [THIRD_PARTY_NOTICES.md](https://github.com/bernardjhuang/agenttune/blob/main/THIRD_PARTY_NOTICES.md).
 
@@ -54,9 +63,9 @@ See [CITATION.cff](CITATION.cff) or use:
 ```bibtex
 @dataset{huang2026_agenttune_benchmarks,
   author    = {Huang, Bernard},
-  title     = {AgentTune 25-Family AI Personality & Behavioral Benchmark Dataset (v1.1.0)},
+  title     = {AgentTune 25-Family AI Personality, Behavioral & AI Trauma Benchmark Dataset (v1.2.0)},
   year      = {2026},
-  version   = {1.1.0},
+  version   = {1.2.0},
   publisher = {GitHub / AgentTune},
   url       = {https://github.com/bernardjhuang/agenttune-benchmarks}
 }
