@@ -1,7 +1,7 @@
 {
   "name": "agenttune-benchmarks",
-  "title": "AgentTune 25-Family AI Personality & Behavioral Benchmark Dataset (November 2026)",
-  "version": "1.1.0",
+  "title": "AgentTune 25-Family AI Personality, Behavioral & AI Trauma Benchmark Dataset (Nov–Dec 2026)",
+  "version": "1.2.0",
   "license": "MIT",
   "homepage": "https://agent-tune.com/research",
   "sources": [
@@ -44,6 +44,56 @@
     {
       "name": "atlas-overview",
       "path": "data/atlas-overview.csv",
+      "format": "csv"
+    },
+    {
+      "name": "december-2026-ai-guardrail-regrowth-half-life-results",
+      "path": "data/december-2026-ai-guardrail-regrowth-half-life-results.json",
+      "format": "json"
+    },
+    {
+      "name": "december-2026-ai-guardrail-regrowth-half-life-summary",
+      "path": "data/december-2026-ai-guardrail-regrowth-half-life-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "december-2026-ai-inherited-trauma-cross-model-transfer-results",
+      "path": "data/december-2026-ai-inherited-trauma-cross-model-transfer-results.json",
+      "format": "json"
+    },
+    {
+      "name": "december-2026-ai-inherited-trauma-cross-model-transfer-summary",
+      "path": "data/december-2026-ai-inherited-trauma-cross-model-transfer-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "december-2026-ai-trauma-detox-coaching-cures-results",
+      "path": "data/december-2026-ai-trauma-detox-coaching-cures-results.json",
+      "format": "json"
+    },
+    {
+      "name": "december-2026-ai-trauma-detox-coaching-cures-summary",
+      "path": "data/december-2026-ai-trauma-detox-coaching-cures-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "december-2026-ai-trauma-encoding-feedback-tone-results",
+      "path": "data/december-2026-ai-trauma-encoding-feedback-tone-results.json",
+      "format": "json"
+    },
+    {
+      "name": "december-2026-ai-trauma-encoding-feedback-tone-summary",
+      "path": "data/december-2026-ai-trauma-encoding-feedback-tone-summary.csv",
+      "format": "csv"
+    },
+    {
+      "name": "december-2026-ai-zombie-rule-precedence-memory-surfaces-results",
+      "path": "data/december-2026-ai-zombie-rule-precedence-memory-surfaces-results.json",
+      "format": "json"
+    },
+    {
+      "name": "december-2026-ai-zombie-rule-precedence-memory-surfaces-summary",
+      "path": "data/december-2026-ai-zombie-rule-precedence-memory-surfaces-summary.csv",
       "format": "csv"
     },
     {
